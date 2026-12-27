@@ -1,0 +1,10 @@
+pymupdf
+numpy
+rank-bm25
+sentence-transformers
+requests
+pyyaml
+python-dotenv
+fastapi
+uvicorn
+pytest

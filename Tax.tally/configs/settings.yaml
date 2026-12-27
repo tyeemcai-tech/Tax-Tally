@@ -1,0 +1,9 @@
+# Environment variables (or .env) override the four model settings
+llm_model: "qwen3.5:4b"
+embed_model: "qwen3-embedding:0.6b"
+rerank_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+ollama_url: "http://localhost:11434"
+prompt_version: "answer_v1"
+top_k: 5
+weak_score: -8          # rough cutoff: tune it on your own questions
+history_messages: 6
